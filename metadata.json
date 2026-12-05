@@ -1,0 +1,6 @@
+{
+  "name": "Glina Escudo — Verificador & Cofre Blindado",
+  "description": "Jogo interativo de defesa cibernética e antifraude: Verificador em 10 segundos com Decodificador Anti-Jargão da Lina e Laboratório Raio-X do Cofre Blindado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
